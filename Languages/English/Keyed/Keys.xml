@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <LanguageData>
-  <FPT_SelectFloor>Select Floor</FPT_SelectFloor>
-  <FPT_SelectFloorDesc>Click a floor tile to select its designator in the Architect menu.</FPT_SelectFloorDesc>
-  <FPT_Grab>Grab</FPT_Grab>
+  <FPT_SelectFloor>Pick floor</FPT_SelectFloor>
+  <FPT_SelectFloorDesc>Click a floor tile on the ground to select it in the architect menu.</FPT_SelectFloorDesc>
+  <FPT_Grab>Pick</FPT_Grab>
   <FPT_MustSelectFloor>Select a floor tile</FPT_MustSelectFloor>
 </LanguageData>
