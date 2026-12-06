@@ -7,7 +7,7 @@ namespace FloorPipetteTool
     {
         public FloorPipetteToolMod(ModContentPack pack) : base(pack)
         {
-            new Harmony("FloorPipetteToolMod").PatchAll();
+            new Harmony("FloorPipetteToolMod").PatchAll(System.Reflection.Assembly.GetExecutingAssembly());
         }
     }
 }
